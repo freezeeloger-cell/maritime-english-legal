@@ -66,6 +66,42 @@
 
   <h2>8. Изменения политики</h2>
   <p>При существенных изменениях мы уведомим пользователей через приложение или на этой странице.</p>
+  <!-- ================================================================= -->
+<!-- ВСТАВИТЬ этот блок в privacy.html                                  -->
+<!-- (репозиторий: freezeeloger-cell/maritime-english-legal)           -->
+<!-- Добавь как новый раздел перед контактами / в конце документа.     -->
+<!-- ================================================================= -->
+
+<h2>Голосовые данные и AI-собеседование / Voice Data & AI Interview</h2>
+
+<p><strong>RU.</strong> В приложении есть функция «Симулятор интервью» (AI-собеседование).
+Когда вы нажимаете «Ответить» и говорите, приложение записывает короткий фрагмент вашего
+голоса и отправляет его на наш сервер (Google Firebase Cloud Functions), который передаёт
+его сервису OpenAI для:</p>
+<ul>
+  <li>распознавания речи в текст (OpenAI Whisper);</li>
+  <li>проведения собеседования и формирования разбора (OpenAI GPT);</li>
+  <li>озвучивания разбора на русском языке (OpenAI Text-to-Speech).</li>
+</ul>
+<p>Аудиозаписи используются только для обработки вашего запроса и <strong>не хранятся</strong>
+на наших серверах. Текст расшифровки и результаты собеседования сохраняются
+<strong>локально на вашем устройстве</strong> (история интервью) и не передаются нам.
+OpenAI выступает обработчиком данных; согласно политике OpenAI API, данные, переданные
+через API, не используются для обучения их моделей. Функция является необязательной,
+доступна по подписке и требует разрешения на доступ к микрофону, которое вы можете
+отозвать в настройках устройства в любой момент.</p>
+
+<p><strong>EN.</strong> The app includes an “Interview Simulator” (AI interview) feature.
+When you tap “Answer” and speak, the app records a short clip of your voice and sends it to
+our server (Google Firebase Cloud Functions), which forwards it to OpenAI to: transcribe your
+speech (OpenAI Whisper), conduct the interview and generate feedback (OpenAI GPT), and read the
+feedback aloud in Russian (OpenAI Text-to-Speech). Audio clips are used only to process your
+request and are <strong>not stored</strong> on our servers. Transcripts and interview results
+are stored <strong>locally on your device</strong> (interview history) and are not sent to us.
+OpenAI acts as a data processor; per the OpenAI API policy, data sent through the API is not
+used to train their models. The feature is optional, available with a subscription, and
+requires microphone permission, which you can revoke in your device settings at any time.</p>
+
 
   <h2>Контакт</h2>
   <p>По вопросам конфиденциальности: <a href="mailto:daniil.radishevskiy@icloud.com">daniil.radishevskiy@icloud.com</a></p>
